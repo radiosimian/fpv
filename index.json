@@ -153,30 +153,26 @@
       "displayport",
       "hd",
       "layout",
-      "mark spatz",
       "micro",
       "msp",
       "osd",
       "radiosimian",
       "rpm filter",
       "toothpick",
-      "uav tech",
       "walksnail"
     ]
   },
   "presets": [
     {
       "fullPath": "presets/2026.6/2-inch-tune/UAV_Tech_Micro.txt",
-      "hash": "1aaf69fe2be34c912b87815eabc0e1d6b91fb6492e10072fa9d0e60936fbcb09",
-      "title": "UAV Tech - Micro (2\" to 4\") [2026.6 port]",
+      "hash": "fde72588f8b39110c7d2123923b29657da4fe1e6866f8fae21abebb7f0d5ea36",
+      "title": "Open-prop Micro (2\" to 4\") [2026.6 port]",
       "firmware_version": [
         "2026.6"
       ],
       "category": "TUNE",
       "status": "EXPERIMENTAL",
       "keywords": [
-        "uav tech",
-        "mark spatz",
         "micro",
         "toothpick",
         "2inch",
@@ -190,7 +186,7 @@
     },
     {
       "fullPath": "presets/2026.6/initial_config/bf_initial_config.txt",
-      "hash": "0c74ea722e02e32619d33d1a41a86bf9300f0e3de66890cee06dd3451ee2f4c0",
+      "hash": "f277c6414ee9117c0f15a54a0e67acd214473e4cdbfb80fbebf1c09abafa54a1",
       "title": "BF Initial Config 2S 2-inch - radiosimian",
       "firmware_version": [
         "2026.6"
